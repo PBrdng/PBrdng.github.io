@@ -6,216 +6,7 @@
     <title>Paul Breiding</title>
     <link href="https://unpkg.com/normalize.css@8.0.0/normalize.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <style>
-        body {
-            font-size: 20px;
-            font-family: 'Roboto', sans-serif;
-            line-height: 1.5;
-            color: #34495E; /* Dark Slate Gray */
-            margin: 0;
-            padding: 0;
-            background-color: #ECF0F1; /* Off-White / Light Gray */
-        }
-        header {
-            background: #333; /* Dark Header */
-            color: #fff;
-            padding: 10px 0; /* Reduced padding */
-            position: fixed;
-            top: 0;
-            width: 100%;
-            z-index: 1000;
-            display: flex; /* Use flexbox for layout */
-            justify-content: center; /* Center items */
-        }
-        nav ul {
-            list-style-type: none;
-            padding: 0;
-            margin: 0;
-            display: flex; /* Flexbox for horizontal layout */
-            justify-content: center; /* Center the items */
-        }
-        nav ul li {
-            display: inline;
-        }
-        nav ul li a {
-            position: relative;
-            display: inline-block;
-            color: white; /* White Text for Links */
-            text-align: center;
-            padding: 10px 15px; /* Keep padding moderate */
-            text-decoration: none;
-            transition: color 0.3s ease;
-            font-size: 16px; /* Adjust font size for header links */
-        }
-        nav ul li a:hover {
-            color: #E74C3C; /* Coral Red on Hover */
-        }
-        .container {
-            margin-top: 80px; /* Space for fixed header */
-            padding: 20px;
-            max-width: 1200px; /* Maximum width set to 1350px */
-            width: 100%; /* Make sure it takes full width until max */
-            margin-left: auto;
-            margin-right: auto;
-            background: #fff; /* White Background for Content */
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-            border-radius: 8px;
-        }
-        h2 {
-            font-size: 32px;
-            margin: 10px 0;
-            color: #0076A8; /* Darker Cool Blue */
-        }
-        h3 {
-            font-size: 24px;
-            margin-top: 20px;
-            color: #0076A8; /* Darker Cool Blue */
-        }
-        p {
-            margin: 10px 0;
-        }
-        .imgR, .imgL {
-            border-radius: 8px;
-            margin-bottom: 20px;
-            max-width: 100%; /* Make sure images are responsive */
-            height: auto; /* Maintain aspect ratio */
-        }
-        .imgR {
-            float: right;
-            padding-top: 20px; /* Optional: extra space from top */
-        }
-        .imgL {
-            float: left;
-            padding-top: 20px; /* Optional: extra space from top */
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 20px;
-        }
-        table td, table td * {
-            vertical-align: top;
-        }
-        th, td {
-            text-align: left;
-            padding: 20px;
-            border: 1px solid rgba(62, 97, 120, 0.1);
-        }
-        tr:nth-child(odd) {
-            background-color: rgba(62, 97, 120, 0.06); /* Row Striping */
-        }
-        footer {
-            text-align: center;
-            padding: 20px;
-            background: #333; /* Dark Footer */
-            color: #fff; /* White Text */
-            margin-top: 20px;
-        }
-        .social-icons {
-            text-align: center;
-            margin: 20px 0;
-        }
-        .social-icons a {
-            margin: 0 15px; 
-            color: #0076A8; /* Darker Cool Blue */
-            font-size: 36px; /* Increased size for icons */
-            padding: 10px; /* Larger clickable area */
-            transition: color 0.3s ease;
-        }
-        .social-icons a:hover {
-            color: #E74C3C; /* Coral Red on Icon Hover */
-        }
-        a {
-            position: relative;
-            color: #34495E; /* Dark Slate Gray for text links */
-            font-weight: 600;
-            text-decoration: none; /* Remove default underline */
-            transition: color 0.3s ease; /* Smooth color transition */
-        }
-        a:hover {
-            color: #E74C3C; /* Coral Red on Hover */
-            text-decoration: underline; /* Underline effect on hover */
-        }
-        .logo-link {
-            display: inline-block;
-            padding: 5px; /* Add slight padding around logo link */
-            padding-top: 10px;
-            transition: background-color 0.3s ease, color 0.3s ease; /* Transition for smooth effect */
-        }
-        .logo-link img {
-            vertical-align: middle; /* Align logo vertically */
-        }
-        .logo-link:hover {
-            background-color: rgba(62, 97, 120, 0.1); /* Background highlight on hover */
-            border-radius: 4px; /* Smooth rounded corners */
-            text-decoration: underline; /* Underline effect on hover */
-            color: #E74C3C; /* Change text color on hover (optional) */
-        }
-        .video-container video {
-        max-width: 300px; 
-        height: auto; /* Maintain aspect ratio */
-        display: block;
-        margin: 0 auto;
-        }
-        
-        /* Responsive Design */
-@media only screen and (max-width: 600px) {
-    h2 {
-        font-size: 24px; /* Smaller h2 for mobile */
-    }
-    h3 {
-        font-size: 20px; /* Smaller h3 for mobile */
-    }
-    body {
-        font-size: 16px; /* Smaller body font size for mobile */
-    }
-    header {
-        padding: 5px 10px; /* Adjust padding to prevent being cut off */
-    }
-    nav ul li {
-        display: inline-block; /* Keep inline-block for horizontal flow */
-    }
-    nav ul li a {
-        font-size: 12px; /* Decrease font size for header links on mobile */
-    }
-    nav ul li a.cv-link {
-        font-size: 0; /* Hide original text size */
-        position: relative; /* Position relative for the pseudo-element */
-    }
-    nav ul li a.cv-link::after {
-        content: "CV"; /* Display abbreviated text "CV" */
-        font-size: 12px; /* Set font size for CV */
-        position: absolute; /* Position absolute to align with the link */
-        left: 10; /* Ensure it aligns correctly with the original link */
-    }
-    .imgR, .imgL {
-        max-width: 90%; /* Allow images to be smaller on mobile */
-        margin: 0 auto; /* Center images */
-        float: none; /* Reset float */
-        padding-top: 20px; /* Optional: extra space from top */
-    }
-    .emmy-logo {
-        display: none; /* Hide the Emmy Noether logo on mobile */
-    }
-    .video-container video {
-        width: 90%; /* Set video width to 90% on mobile */
-        max-width: 300px; 
-        height: auto; /* Maintain aspect ratio */
-        display: block;
-        margin: 0 auto;
-    }
-    .container {
-        padding: 10px; /* Reduce padding on mobile */
-    }
-    .social-icons a {
-        font-size: 30px; /* Smaller icons for mobile */
-    }
-    iframe {
-        width: 100%; /* Full width for mobile iframes */
-        height: auto; /* Maintain aspect ratio */
-    }
-}
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 
@@ -247,7 +38,7 @@
     <p>
     <hr>
 
-    <table rules="rows">
+    <table rules="rows" class="papers-table">
         <tr>
             <td>
                 <h3>Expository articles</h3>
@@ -275,7 +66,7 @@
                 <h3>Mathematics of Data</h3>
 
                 <a href="https://arxiv.org/abs/2512.21029">Critical Points of Degenerate Metrics on Algebraic Varieties: A Tale of Overparametrization</a><br>
-                with G. L. Marchetti, E. Connelly, and K. Kohn. arXiv:2512.21029.
+                with G. L. Marchetti, E. Connelly, and K. Kohn. Mathematical Foundations of Machine Learning (to appear).
                 <p>
 
                 <a href="https://arxiv.org/abs/2203.01694">Line Multiview Varieties</a><br>
@@ -304,8 +95,20 @@
             </td>
         </tr>
         <tr>
-            <td>
+            <td rowspan="2">
                 <h3>Computational Algebraic Geometry</h3>
+
+                <a href="https://arxiv.org/pdf/2608.01966">Numerical Irreducible Decomposition in Julia</a><br>
+                arXiv:2608.01966.
+                <p>
+
+                <a href="https://arxiv.org/abs/2604.16623">Low-Memory Numerical Certification</a><br>
+                with T. Brysiewicz and D. K. Johnson. arXiv:2604.16623.
+                <p>
+
+                <a href="https://arxiv.org/abs/2601.04383">Elimination Without Eliminating: Computing Complements of Real Hypersurfaces Using Pseudo-Witness Sets</a><br>
+                with J. Cobb, A. K. Englander, N. Farnsworth, J. D. Hauenstein, O. Henriksson, D. K. Johnson, J. L. Garcia and D. Mundayur. arXiv:2601.04383.
+                <p>
 
                 <a href="https://arxiv.org/abs/2509.08084">Homotopy Iterators</a><br>
                 with T. Brysiewicz, H. Friedman. arXiv:2509.08084.
@@ -372,6 +175,19 @@
 
                 <a href="https://arxiv.org/abs/1807.04530">On the geometry of the set of symmetric matrices with repeated eigenvalues</a><br>
                 with K. Kozhasov and A. Lerario. Arnold Mathematical Journal 1 (4) (2019), 423-443.
+                <p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <h3>Mathematical ecology</h3>
+
+                <a href="https://www.biorxiv.org/content/10.64898/2026.06.11.728491v1">Emergent feasibility in random ecological systems with higher-order interactions</a><br>
+                with P. Lechon-Alonso, A. Strang and S. Allesina, bioRxiv:2026.06.11.728491.
+                <p>
+
+                <a href="https://www.biorxiv.org/content/10.64898/2026.04.24.720639v1">Tipping points are typical in ecosystems with higher-order interactions</a><br>
+                with P. Lechon-Alonso, Z. R. Miller, A. Liaghat, M. Pascual, and S. Allesina, bioRxiv:2026.04.24.720639.
                 <p>
             </td>
         </tr>
